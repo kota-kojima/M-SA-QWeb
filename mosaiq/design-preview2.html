@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>ABOUT デザイン追加案</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #eee; font-family: 'Noto Sans JP', sans-serif; }
+
+    .label {
+      text-align: center;
+      padding: 40px 0 14px;
+      font-size: 0.85rem;
+      font-weight: 900;
+      color: #999;
+      letter-spacing: 0.12em;
+    }
+    .wrap {
+      max-width: 1100px;
+      margin: 0 auto 56px;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 12px 48px rgba(0,0,0,0.15);
+    }
+
+    /* ===== ⑥ グロウ×ダーク ===== */
+    .d6 {
+      background: #0d0a07;
+      min-height: 460px;
+      display: flex;
+      align-items: center;
+      padding: 64px 64px;
+      gap: 60px;
+      position: relative;
+      overflow: hidden;
+    }
+    .d6::before {
+      content: '';
+      position: absolute;
+      width: 500px; height: 500px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(244,163,2,0.25) 0%, transparent 70%);
+      top: -100px; left: -100px;
+      pointer-events: none;
+    }
+    .d6::after {
+      content: '';
+      position: absolute;
+      width: 300px; height: 300px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255,94,126,0.15) 0%, transparent 70%);
+      bottom: -60px; right: 200px;
+      pointer-events: none;
+    }
+    .d6-left { position: relative; z-index: 1; flex: 1; }
+    .d6-tag {
+      display: inline-block;
+      border: 1px solid rgba(244,163,2,0.6);
+      color: #f4a302;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      padding: 4px 14px;
+      border-radius: 100px;
+      margin-bottom: 24px;
+      font-family: 'Nunito', sans-serif;
+    }
+    .d6-left h2 {
+      font-size: clamp(2.2rem, 3.5vw, 3.2rem);
+      font-weight: 900;
+      color: #fff;
+      line-height: 1.45;
+      text-shadow: 0 0 40px rgba(244,163,2,0.3);
+    }
+    .d6-left h2 em {
+      color: #f4a302;
+      font-style: normal;
+      text-shadow: 0 0 30px rgba(244,163,2,0.8);
+    }
+    .d6-right {
+      position: relative; z-index: 1;
+      display: flex; flex-direction: column; gap: 14px;
+      min-width: 300px;
+    }
+    .d6-btn {
+      border: 1px solid rgba(255,255,255,0.15);
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(8px);
+      border-radius: 16px;
+      padding: 20px 28px;
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.95rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .d6-btn:hover {
+      border-color: rgba(244,163,2,0.6);
+      background: rgba(244,163,2,0.1);
+    }
+    .d6-btn .arr {
+      width: 32px; height: 32px;
+      background: #f4a302;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 0.9rem;
+    }
+
+    /* ===== ⑦ 大きな円×オレンジ ===== */
+    .d7 {
+      background: #fff9f2;
+      min-height: 460px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      overflow: hidden;
+      position: relative;
+    }
+    .d7-left {
+      padding: 64px 56px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      position: relative;
+      z-index: 1;
+    }
+    .d7-left h2 {
+      font-size: clamp(2rem, 3vw, 2.8rem);
+      font-weight: 900;
+      color: #1a1410;
+      line-height: 1.5;
+    }
+    .d7-left h2 span { color: #f4a302; }
+    .d7-left p {
+      color: #6b5a4e;
+      margin-top: 16px;
+      font-size: 0.85rem;
+      line-height: 1.8;
+    }
+    .d7-right {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .d7-circle {
+      width: 520px; height: 520px;
+      background: #f4a302;
+      border-radius: 50%;
+      position: absolute;
+      right: -100px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .d7-btns {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      padding-right: 20px;
+    }
+    .d7-btn {
+      background: #fff;
+      border-radius: 100px;
+      padding: 16px 28px;
+      color: #1a1410;
+      font-weight: 900;
+      font-size: 0.9rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      text-decoration: none;
+      width: 260px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+
+    /* ===== ⑧ フルオレンジ＋大テキスト ===== */
+    .d8 {
+      background: #f4a302;
+      min-height: 460px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 64px 80px;
+      position: relative;
+      overflow: hidden;
+    }
+    .d8-bg {
+      position: absolute;
+      font-family: 'Nunito', sans-serif;
+      font-weight: 900;
+      font-size: 22vw;
+      color: rgba(255,255,255,0.1);
+      line-height: 1;
+      right: -40px;
+      bottom: -20px;
+      pointer-events: none;
+      letter-spacing: -0.04em;
+    }
+    .d8-left { position: relative; z-index: 1; }
+    .d8-left h2 {
+      font-size: clamp(2.2rem, 4vw, 3.5rem);
+      font-weight: 900;
+      color: #fff;
+      line-height: 1.4;
+    }
+    .d8-left p {
+      color: rgba(255,255,255,0.75);
+      margin-top: 16px;
+      font-size: 0.9rem;
+      line-height: 1.8;
+    }
+    .d8-right {
+      position: relative; z-index: 1;
+      display: flex; flex-direction: column; gap: 14px;
+      min-width: 280px;
+    }
+    .d8-btn {
+      background: rgba(255,255,255,0.2);
+      border: 1.5px solid rgba(255,255,255,0.5);
+      border-radius: 100px;
+      padding: 16px 28px;
+      color: #fff;
+      font-weight: 900;
+      font-size: 0.9rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      text-decoration: none;
+      backdrop-filter: blur(4px);
+    }
+    .d8-btn.-fill {
+      background: #fff;
+      color: #f4a302;
+      border-color: #fff;
+    }
+
+    /* ===== ⑨ ウェーブ分割 ===== */
+    .d9 {
+      min-height: 460px;
+      position: relative;
+      overflow: hidden;
+      background: #1a1410;
+    }
+    .d9-wave {
+      position: absolute;
+      inset: 0;
+      background: #f4a302;
+      clip-path: ellipse(60% 100% at 30% 50%);
+    }
+    .d9-inner {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 460px;
+      align-items: center;
+      padding: 64px 64px;
+      gap: 40px;
+    }
+    .d9-left h2 {
+      font-size: clamp(2rem, 3.2vw, 2.8rem);
+      font-weight: 900;
+      color: #fff;
+      line-height: 1.5;
+    }
+    .d9-left p {
+      color: rgba(255,255,255,0.55);
+      margin-top: 16px;
+      font-size: 0.85rem;
+    }
+    .d9-right {
+      display: flex; flex-direction: column; gap: 14px;
+    }
+    .d9-btn {
+      background: #1a1410;
+      border-radius: 16px;
+      padding: 18px 28px;
+      color: #fff;
+      font-weight: 900;
+      font-size: 0.9rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      text-decoration: none;
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+    .d9-btn .arr {
+      width: 30px; height: 30px;
+      background: #f4a302;
+      border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 0.85rem;
+    }
+
+    /* ===== ⑩ ストライプ×グラデ ===== */
+    .d10 {
+      background: linear-gradient(135deg, #f4a302 0%, #ff5e7e 50%, #A855F7 100%);
+      min-height: 460px;
+      display: flex;
+      align-items: center;
+      padding: 64px 80px;
+      gap: 80px;
+      position: relative;
+      overflow: hidden;
+    }
+    .d10::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(
+        -45deg,
+        rgba(255,255,255,0.04) 0px,
+        rgba(255,255,255,0.04) 1px,
+        transparent 1px,
+        transparent 20px
+      );
+    }
+    .d10-left { position: relative; z-index: 1; flex: 1; }
+    .d10-left h2 {
+      font-size: clamp(2.2rem, 3.5vw, 3.2rem);
+      font-weight: 900;
+      color: #fff;
+      line-height: 1.45;
+      text-shadow: 0 2px 20px rgba(0,0,0,0.2);
+    }
+    .d10-left p {
+      color: rgba(255,255,255,0.8);
+      margin-top: 16px;
+      font-size: 0.85rem;
+      line-height: 1.8;
+    }
+    .d10-right {
+      position: relative; z-index: 1;
+      display: flex; flex-direction: column; gap: 14px;
+      min-width: 280px;
+    }
+    .d10-btn {
+      background: rgba(255,255,255,0.15);
+      border: 1.5px solid rgba(255,255,255,0.4);
+      border-radius: 100px;
+      padding: 16px 28px;
+      color: #fff;
+      font-weight: 900;
+      font-size: 0.9rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      text-decoration: none;
+      backdrop-filter: blur(8px);
+    }
+    .d10-btn.-fill {
+      background: #fff;
+      color: #f4a302;
+    }
+  </style>
+</head>
+<body>
+
+<div style="text-align:center;padding:40px 0 8px;font-family:'Nunito',sans-serif;font-weight:900;font-size:1.4rem;color:#333;">③・④系 追加デザイン案</div>
+<div style="text-align:center;padding:0 0 32px;font-size:0.85rem;color:#999;">③ダーク系・④ダイナミック系をベースにした5案</div>
+
+<div class="label">⑥ グロウ×ダーク（③の発展・光の演出）</div>
+<div class="wrap">
+  <div class="d6">
+    <div class="d6-left">
+      <span class="d6-tag">ABOUT MØSAÏQ</span>
+      <h2>挑戦者よ。<br>夢で終わるな。<br><em>事業にしろ。</em></h2>
+    </div>
+    <div class="d6-right">
+      <a href="#" class="d6-btn">MØSAÏQとは <div class="arr">→</div></a>
+      <a href="#" class="d6-btn">参加する <div class="arr">→</div></a>
+      <a href="#" class="d6-btn">イベント一覧 <div class="arr">→</div></a>
+    </div>
+  </div>
+</div>
+
+<div class="label">⑦ 大きな円×クリーム（④の発展・円で動き）</div>
+<div class="wrap">
+  <div class="d7">
+    <div class="d7-left">
+      <h2>挑戦者よ。<br>夢で終わるな。<br><span>事業にしろ。</span></h2>
+      <p>「やりたいことはあるけど、何から始めれば…」<br>そんな人こそ、MØSAÏQへ。</p>
+    </div>
+    <div class="d7-right">
+      <div class="d7-circle"></div>
+      <div class="d7-btns">
+        <a href="#" class="d7-btn">MØSAÏQとは <span>→</span></a>
+        <a href="#" class="d7-btn">参加する <span>→</span></a>
+        <a href="#" class="d7-btn">イベント一覧 <span>→</span></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="label">⑧ フルオレンジ＋大テキスト背景（④の発展・ブランド感）</div>
+<div class="wrap">
+  <div class="d8">
+    <div class="d8-bg">MQ</div>
+    <div class="d8-left">
+      <h2>挑戦者よ。<br>夢で終わるな。<br>事業にしろ。</h2>
+      <p>「やりたいことはあるけど、<br>何から始めれば…」<br>そんな人こそ、MØSAÏQへ。</p>
+    </div>
+    <div class="d8-right">
+      <a href="#" class="d8-btn -fill">MØSAÏQとは <span>→</span></a>
+      <a href="#" class="d8-btn">参加する <span>→</span></a>
+      <a href="#" class="d8-btn">イベント一覧 <span>→</span></a>
+    </div>
+  </div>
+</div>
+
+<div class="label">⑨ ウェーブ分割×ダーク（③④ミックス・流れるような境界）</div>
+<div class="wrap">
+  <div class="d9">
+    <div class="d9-wave"></div>
+    <div class="d9-inner">
+      <div class="d9-left">
+        <h2>挑戦者よ。<br>夢で終わるな。<br>事業にしろ。</h2>
+        <p>ABOUT MØSAÏQ</p>
+      </div>
+      <div class="d9-right">
+        <a href="#" class="d9-btn">MØSAÏQとは <div class="arr">→</div></a>
+        <a href="#" class="d9-btn">参加する <div class="arr">→</div></a>
+        <a href="#" class="d9-btn">イベント一覧 <div class="arr">→</div></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="label">⑩ マルチカラーグラデ（③④の発展・鮮やか・エネルギッシュ）</div>
+<div class="wrap">
+  <div class="d10">
+    <div class="d10-left">
+      <h2>挑戦者よ。<br>夢で終わるな。<br>事業にしろ。</h2>
+      <p>「やりたいことはあるけど、<br>何から始めれば…」<br>そんな人こそ、MØSAÏQへ。</p>
+    </div>
+    <div class="d10-right">
+      <a href="#" class="d10-btn -fill">MØSAÏQとは <span>→</span></a>
+      <a href="#" class="d10-btn">参加する <span>→</span></a>
+      <a href="#" class="d10-btn">イベント一覧 <span>→</span></a>
+    </div>
+  </div>
+</div>
+
+<div style="height:64px;"></div>
+</body>
+</html>

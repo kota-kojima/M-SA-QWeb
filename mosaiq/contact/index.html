@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <meta name="theme-color" content="#f4a302">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <meta name="format-detection" content="telephone=no">
+  <link rel="icon" href="../assets/images/common/favicon.svg" type="image/svg+xml">
+  <script defer src="../assets/js/vendor.js"></script>
+  <script defer src="../assets/js/common.js"></script>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/utilities.css">
+  <link rel="stylesheet" href="../assets/css/mosaiq.css">
+  <script>
+    window.addEventListener('load', function() {
+      setTimeout(function() {
+        var el = document.getElementById('loading');
+        if (el) { el.style.display = 'none'; }
+      }, 3000);
+    });
+  </script>
+  <title>CONTACT | MØSAÏQ</title>
+  <meta name="description" content="MØSAÏQへのお問い合わせ・参加申請はこちらから。" />
+</head>
+
+<body id="pagetop" class="p_contact">
+<div class="">
+
+<!-- Loading -->
+<div class="l_loading" id="loading">
+  <p class="l_loading_txt">LOADING<span class="dot">.</span><span class="dot">.</span><span class="dot">.</span></p>
+  <div class="l_loading_circle"></div>
+</div>
+
+<!-- Header -->
+<header class="l_header -scrolled" role="banner" id="header">
+  <div class="l_header_inner">
+    <div class="l_header_logo">
+      <a href="../index.html">
+        <img src="../assets/images/common/logo.svg" alt="MØSAÏQ" width="160" height="30">
+      </a>
+    </div>
+    <div class="l_header_nav" role="navigation">
+      <nav class="l_header_menu-pc" id="header-menu"><i class="current"></i>
+        <ul class="l_header_menu-pc_list">
+          <li><a href="../about/index.html" class="js-hoverUp-btn"><span class="js-hoverUp">ABOUT</span></a></li>
+          <li><a href="../events/index.html" class="js-hoverUp-btn"><span class="js-hoverUp">EVENTS</span></a></li>
+          <li><a href="../news/index.html" class="js-hoverUp-btn"><span class="js-hoverUp">NEWS</span></a></li>
+          <li><a href="../join/index.html" class="js-hoverUp-btn"><span class="js-hoverUp">JOIN</span></a></li>
+        </ul>
+        <a class="l_header_btn" href="index.html" style="background-color:var(--mq-orange-dark)!important;"><span>CONTACT</span></a>
+      </nav>
+    </div>
+    <button class="l_header_menu-btn" id="flopoverMenu_btn" aria-expanded="false" aria-label="メニューを開閉" data-target="flopoverMenu">
+      <span class="l_header_menu-btn_txt">MENU</span>
+      <i><span></span><span></span><span></span></i>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile Menu -->
+<div class="l_flopoverMenu" id="flopoverMenu" aria-label="メニュー" aria-hidden="true">
+  <div class="l_flopoverMenu_content -scrollable">
+    <div class="l_flopoverMenu_inner">
+      <nav class="l_flopoverMenu_nav">
+        <ul class="l_flopoverMenu_menu">
+          <li><a href="../index.html">HOME</a></li>
+          <li><a href="../about/index.html">ABOUT</a></li>
+          <li><a href="../events/index.html">EVENTS</a></li>
+          <li><a href="../news/index.html">NEWS</a></li>
+          <li><a href="../join/index.html">JOIN</a></li>
+        </ul>
+        <a class="l_flopoverMenu_btn" href="index.html"><span>CONTACT</span></a>
+      </nav>
+    </div>
+  </div>
+</div>
+
+<!-- Hero -->
+<div class="p_inner_hero" style="background: linear-gradient(135deg, #A855F7, #ff5e7e)!important;">
+  <div class="p_inner_hero_deco" style="width:280px;height:280px;top:-80px;left:-60px;"></div>
+  <div class="p_inner_hero_deco" style="width:200px;height:200px;bottom:-60px;right:10%;"></div>
+  <p class="p_inner_hero_en">CONTACT</p>
+  <h1 class="p_inner_hero_ttl">CONTACT</h1>
+  <p class="p_inner_hero_sub">お問い合わせ・参加申請はこちら</p>
+</div>
+
+<main class="l_main" role="main">
+
+  <section class="p_inner_section">
+    <div class="c_section_inner">
+
+      <!-- Intro -->
+      <div style="text-align:center;margin-bottom:56px;">
+        <p style="font-size:0.95rem;color:var(--mq-text-sub);line-height:1.9;max-width:560px;margin:0 auto;">
+          参加のお申し込み、イベントのご質問、その他お問い合わせなど、<br>
+          お気軽にご連絡ください。通常2〜3営業日以内にご返信します。
+        </p>
+      </div>
+
+      <!-- Form -->
+      <div class="p_contact_form">
+        <form action="#" method="post">
+
+          <div class="p_contact_field">
+            <label class="p_contact_label" for="name">お名前<span>必須</span></label>
+            <input class="p_contact_input" type="text" id="name" name="name" placeholder="山田 太郎" required>
+          </div>
+
+          <div class="p_contact_field">
+            <label class="p_contact_label" for="email">メールアドレス<span>必須</span></label>
+            <input class="p_contact_input" type="email" id="email" name="email" placeholder="example@email.com" required>
+          </div>
+
+          <div class="p_contact_field">
+            <label class="p_contact_label" for="subject">お問い合わせの種類</label>
+            <select class="p_contact_select" id="subject" name="subject">
+              <option value="">選択してください</option>
+              <option value="join">コミュニティへの参加申請</option>
+              <option value="event">イベントについて</option>
+              <option value="plan">プランについて</option>
+              <option value="other">その他</option>
+            </select>
+          </div>
+
+          <div class="p_contact_field">
+            <label class="p_contact_label" for="plan">希望プラン</label>
+            <select class="p_contact_select" id="plan" name="plan">
+              <option value="">選択してください</option>
+              <option value="free">FREE（無料）</option>
+              <option value="standard">STANDARD（¥980/月）</option>
+              <option value="premium">PREMIUM（¥2,980/月）</option>
+              <option value="other">まだ決めていない</option>
+            </select>
+          </div>
+
+          <div class="p_contact_field">
+            <label class="p_contact_label" for="message">メッセージ<span>必須</span></label>
+            <textarea class="p_contact_textarea" id="message" name="message" placeholder="お気軽にどうぞ！" required></textarea>
+          </div>
+
+          <div class="p_contact_field" style="display:flex;align-items:flex-start;gap:12px;background:var(--mq-bg-warm);padding:16px;border-radius:12px;">
+            <input type="checkbox" id="privacy" name="privacy" required style="margin-top:3px;width:18px;height:18px;accent-color:var(--mq-orange);flex-shrink:0;">
+            <label for="privacy" style="font-size:0.85rem;color:var(--mq-text-sub);line-height:1.6;cursor:pointer;">
+              <a href="../privacy/index.html" style="color:var(--mq-orange);">プライバシーポリシー</a>に同意します
+            </label>
+          </div>
+
+          <button type="submit" class="p_contact_submit">送信する →</button>
+
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="l_footer" role="contentinfo">
+  <div class="l_footer_inner">
+    <div class="l_footer_logo">
+      <a href="../index.html" class="block">
+        <img src="../assets/images/common/logo.svg" alt="MØSAÏQ" width="140">
+      </a>
+    </div>
+    <nav class="l_footer_nav" role="navigation">
+      <ul class="l_footer_menu">
+        <li><a href="../index.html" class="js-hoverUp-btn"><span class="js-hoverUp">HOME</span></a></li>
+        <li><a href="../about/index.html" class="js-hoverUp-btn"><span class="js-hoverUp">ABOUT</span></a></li>
+        <li><a href="../events/index.html" class="js-hoverUp-btn"><span class="js-hoverUp">EVENTS</span></a></li>
+        <li><a href="../news/index.html" class="js-hoverUp-btn"><span class="js-hoverUp">NEWS</span></a></li>
+        <li><a href="../join/index.html" class="js-hoverUp-btn"><span class="js-hoverUp">JOIN</span></a></li>
+      </ul>
+      <a class="l_footer_btn" href="index.html"><span>CONTACT</span></a>
+    </nav>
+    <div class="l_footer_bottom">
+      <nav class="l_footer_bottom_nav">
+        <ul class="l_footer_bottom_menu">
+          <li><a href="../privacy/index.html" class="c_link js-hoverUp-btn"><span class="js-hoverUp">PRIVACY POLICY</span></a></li>
+        </ul>
+        <p class="l_footer_copy">© MØSAÏQ</p>
+      </nav>
+      <div class="l_footer_pagetop font-en">
+        <a href="#pagetop" class="c_btn -xsmall -border">
+          <span class="c_btn_body"><span class="c_btn_txt js-hoverUp">PAGE TOP</span></span>
+          <i class="c_btn_icon c_icon -arrow-top"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</div>
+</body>
+</html>

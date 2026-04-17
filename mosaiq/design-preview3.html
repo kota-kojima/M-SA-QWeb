@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>ABOUT デザイン追加案（明るい版）</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #f0ece6; font-family: 'Noto Sans JP', sans-serif; }
+    .label {
+      text-align: center;
+      padding: 40px 0 14px;
+      font-size: 0.85rem;
+      font-weight: 900;
+      color: #aaa;
+      letter-spacing: 0.12em;
+    }
+    .wrap {
+      max-width: 1100px;
+      margin: 0 auto 56px;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 12px 48px rgba(0,0,0,0.1);
+    }
+
+    /* ===== ⑪ 大テキスト×白背景（③明るい版） ===== */
+    .d11 {
+      background: #fff;
+      min-height: 460px;
+      display: flex;
+      align-items: center;
+      padding: 64px 72px;
+      gap: 60px;
+      position: relative;
+      overflow: hidden;
+    }
+    .d11-bg {
+      position: absolute;
+      font-family: 'Nunito', sans-serif;
+      font-weight: 900;
+      font-size: 18vw;
+      color: rgba(244,163,2,0.07);
+      line-height: 0.9;
+      left: 0; top: 50%;
+      transform: translateY(-50%);
+      pointer-events: none;
+      white-space: nowrap;
+      letter-spacing: -0.03em;
+    }
+    .d11-left { position: relative; z-index: 1; flex: 1; }
+    .d11-tag {
+      display: inline-block;
+      background: #f4a302;
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      padding: 5px 16px;
+      border-radius: 100px;
+      margin-bottom: 24px;
+      font-family: 'Nunito', sans-serif;
+    }
+    .d11-left h2 {
+      font-size: clamp(2rem, 3.2vw, 3rem);
+      font-weight: 900;
+      color: #1a1410;
+      line-height: 1.45;
+    }
+    .d11-left h2 em {
+      color: #f4a302;
+      font-style: normal;
+    }
+    .d11-right {
+      position: relative; z-index: 1;
+      display: flex; flex-direction: column; gap: 14px;
+      min-width: 300px;
+    }
+    .d11-btn {
+      background: #fff9f2;
+      border: 2px solid rgba(244,163,2,0.3);
+      border-radius: 16px;
+      padding: 20px 28px;
+      color: #1a1410;
+      font-weight: 700;
+      font-size: 0.95rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .d11-btn:hover { border-color: #f4a302; background: #fff3d6; }
+    .d11-btn .arr {
+      width: 32px; height: 32px;
+      background: #f4a302;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      color: #fff; font-size: 0.9rem;
+    }
+
+    /* ===== ⑫ オレンジ×ピンク斜め（④明るい発展） ===== */
+    .d12 {
+      min-height: 460px;
+      position: relative;
+      overflow: hidden;
+      background: #fff0f3;
+    }
+    .d12-bg {
+      position: absolute;
+      inset: 0;
+      background: #f4a302;
+      clip-path: polygon(0 0, 58% 0, 44% 100%, 0 100%);
+    }
+    .d12-inner {
+      position: relative; z-index: 1;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 460px;
+      align-items: center;
+      padding: 64px 72px;
+      gap: 48px;
+    }
+    .d12-left h2 {
+      font-size: clamp(2rem, 3.2vw, 2.8rem);
+      font-weight: 900;
+      color: #fff;
+      line-height: 1.5;
+    }
+    .d12-left p {
+      color: rgba(255,255,255,0.8);
+      margin-top: 16px;
+      font-size: 0.85rem;
+      line-height: 1.8;
+    }
+    .d12-right { display: flex; flex-direction: column; gap: 14px; }
+    .d12-btn {
+      background: #fff;
+      border-radius: 100px;
+      padding: 18px 28px;
+      font-weight: 900;
+      font-size: 0.9rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      text-decoration: none;
+      color: #f4a302;
+      box-shadow: 0 4px 20px rgba(255,94,126,0.15);
+    }
+    .d12-btn .arr {
+      width: 30px; height: 30px;
+      background: linear-gradient(135deg, #f4a302, #ff5e7e);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      color: #fff; font-size: 0.85rem;
+    }
+
+    /* ===== ⑬ 大きな円×クリーム（⑦ポップ発展） ===== */
+    .d13 {
+      background: linear-gradient(135deg, #fff9f2 0%, #fff0f8 100%);
+      min-height: 460px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      position: relative;
+      overflow: hidden;
+    }
+    .d13-deco1 {
+      position: absolute;
+      width: 400px; height: 400px;
+      border-radius: 50%;
+      background: rgba(244,163,2,0.12);
+      top: -80px; right: 280px;
+      pointer-events: none;
+    }
+    .d13-deco2 {
+      position: absolute;
+      width: 200px; height: 200px;
+      border-radius: 50%;
+      background: rgba(255,94,126,0.1);
+      bottom: -40px; left: 200px;
+      pointer-events: none;
+    }
+    .d13-left {
+      padding: 64px 56px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      position: relative; z-index: 1;
+    }
+    .d13-left h2 {
+      font-size: clamp(2rem, 3vw, 2.8rem);
+      font-weight: 900;
+      color: #1a1410;
+      line-height: 1.5;
+    }
+    .d13-left h2 span { color: #f4a302; }
+    .d13-left p {
+      color: #6b5a4e;
+      margin-top: 16px;
+      font-size: 0.85rem;
+      line-height: 1.8;
+    }
+    .d13-right {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 1;
+    }
+    .d13-circle {
+      position: absolute;
+      right: -60px;
+      width: 440px; height: 440px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #f4a302 0%, #ff5e7e 100%);
+    }
+    .d13-btns {
+      position: relative; z-index: 1;
+      display: flex; flex-direction: column; gap: 14px;
+      padding-right: 30px;
+    }
+    .d13-btn {
+      background: rgba(255,255,255,0.9);
+      border-radius: 100px;
+      padding: 16px 28px;
+      font-weight: 900;
+      font-size: 0.9rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      text-decoration: none;
+      color: #1a1410;
+      width: 260px;
+      backdrop-filter: blur(8px);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    }
+
+    /* ===== ⑭ カラフルブロック（⑥明るい版） ===== */
+    .d14 {
+      background: #fff9f2;
+      min-height: 460px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      overflow: hidden;
+    }
+    .d14-left {
+      background: linear-gradient(160deg, #FFD600 0%, #f4a302 100%);
+      padding: 64px 56px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .d14-left::after {
+      content: 'MØSAÏQ';
+      position: absolute;
+      font-family: 'Nunito', sans-serif;
+      font-weight: 900;
+      font-size: 5rem;
+      color: rgba(255,255,255,0.15);
+      bottom: -10px; right: -10px;
+      pointer-events: none;
+    }
+    .d14-left h2 {
+      font-size: clamp(2rem, 3vw, 2.8rem);
+      font-weight: 900;
+      color: #fff;
+      line-height: 1.5;
+      position: relative; z-index: 1;
+    }
+    .d14-right {
+      padding: 64px 48px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 16px;
+    }
+    .d14-btn {
+      border-radius: 20px;
+      padding: 20px 28px;
+      font-weight: 900;
+      font-size: 0.95rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      text-decoration: none;
+    }
+    .d14-btn.a { background: #fff3cd; color: #b87700; }
+    .d14-btn.b { background: #ffe0e8; color: #d4004a; }
+    .d14-btn.c { background: #e0f7ef; color: #00875a; }
+    .d14-btn .arr {
+      width: 30px; height: 30px;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 0.85rem;
+    }
+    .d14-btn.a .arr { background: #f4a302; color: #fff; }
+    .d14-btn.b .arr { background: #ff5e7e; color: #fff; }
+    .d14-btn.c .arr { background: #3ecf8e; color: #fff; }
+
+    /* ===== ⑮ ポップタイル（コラージュ風） ===== */
+    .d15 {
+      background: #fff;
+      min-height: 460px;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      overflow: hidden;
+    }
+    .d15-left {
+      padding: 64px 56px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      position: relative;
+    }
+    .d15-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #fff3cd;
+      color: #b87700;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      padding: 6px 14px;
+      border-radius: 100px;
+      margin-bottom: 20px;
+      width: fit-content;
+    }
+    .d15-left h2 {
+      font-size: clamp(2rem, 3.2vw, 2.8rem);
+      font-weight: 900;
+      color: #1a1410;
+      line-height: 1.5;
+    }
+    .d15-left h2 span { color: #f4a302; }
+    .d15-left p {
+      color: #6b5a4e;
+      margin-top: 16px;
+      font-size: 0.85rem;
+      line-height: 1.8;
+    }
+    .d15-right {
+      display: grid;
+      grid-template-rows: 1fr 1fr 1fr;
+    }
+    .d15-tile {
+      padding: 28px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 900;
+      font-size: 1rem;
+      text-decoration: none;
+      transition: filter 0.2s;
+    }
+    .d15-tile:hover { filter: brightness(0.95); }
+    .d15-tile.a { background: #f4a302; color: #fff; }
+    .d15-tile.b { background: #ff5e7e; color: #fff; }
+    .d15-tile.c { background: #3ecf8e; color: #fff; }
+    .d15-tile .arr {
+      width: 36px; height: 36px;
+      background: rgba(255,255,255,0.3);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1rem;
+    }
+  </style>
+</head>
+<body>
+
+<div style="text-align:center;padding:40px 0 8px;font-family:'Nunito',sans-serif;font-weight:900;font-size:1.4rem;color:#333;">明るい色のみ 追加デザイン案</div>
+<div style="text-align:center;padding:0 0 32px;font-size:0.85rem;color:#aaa;">③④⑥⑦のエッセンスを明るいカラーで再構成</div>
+
+<div class="label">⑪ 大テキスト×白背景（③の明るい版）</div>
+<div class="wrap">
+  <div class="d11">
+    <div class="d11-bg">ABOUT MØSAÏQ</div>
+    <div class="d11-left">
+      <span class="d11-tag">ABOUT MØSAÏQ</span>
+      <h2>挑戦者よ。<br>夢で終わるな。<br><em>事業にしろ。</em></h2>
+    </div>
+    <div class="d11-right">
+      <a href="#" class="d11-btn">MØSAÏQとは <div class="arr">→</div></a>
+      <a href="#" class="d11-btn">参加する <div class="arr">→</div></a>
+      <a href="#" class="d11-btn">イベント一覧 <div class="arr">→</div></a>
+    </div>
+  </div>
+</div>
+
+<div class="label">⑫ オレンジ×ピンク斜め分割（④の明るい発展）</div>
+<div class="wrap">
+  <div class="d12">
+    <div class="d12-bg"></div>
+    <div class="d12-inner">
+      <div class="d12-left">
+        <h2>挑戦者よ。<br>夢で終わるな。<br>事業にしろ。</h2>
+        <p>「やりたいことはあるけど、<br>何から始めれば…」<br>そんな人こそ、MØSAÏQへ。</p>
+      </div>
+      <div class="d12-right">
+        <a href="#" class="d12-btn">MØSAÏQとは <div class="arr">→</div></a>
+        <a href="#" class="d12-btn">参加する <div class="arr">→</div></a>
+        <a href="#" class="d12-btn">イベント一覧 <div class="arr">→</div></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="label">⑬ グラデ円×クリーム（⑦のポップ発展）</div>
+<div class="wrap">
+  <div class="d13">
+    <div class="d13-deco1"></div>
+    <div class="d13-deco2"></div>
+    <div class="d13-left">
+      <h2>挑戦者よ。<br>夢で終わるな。<br><span>事業にしろ。</span></h2>
+      <p>「やりたいことはあるけど、<br>何から始めれば…」<br>そんな人こそ、MØSAÏQへ。</p>
+    </div>
+    <div class="d13-right">
+      <div class="d13-circle"></div>
+      <div class="d13-btns">
+        <a href="#" class="d13-btn">MØSAÏQとは <span>→</span></a>
+        <a href="#" class="d13-btn">参加する <span>→</span></a>
+        <a href="#" class="d13-btn">イベント一覧 <span>→</span></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="label">⑭ 左グラデ×右カラフルボタン（⑥の明るい版）</div>
+<div class="wrap">
+  <div class="d14">
+    <div class="d14-left">
+      <h2>挑戦者よ。<br>夢で終わるな。<br>事業にしろ。</h2>
+    </div>
+    <div class="d14-right">
+      <a href="#" class="d14-btn a">MØSAÏQとは <div class="arr">→</div></a>
+      <a href="#" class="d14-btn b">参加する <div class="arr">→</div></a>
+      <a href="#" class="d14-btn c">イベント一覧 <div class="arr">→</div></a>
+    </div>
+  </div>
+</div>
+
+<div class="label">⑮ ポップカラータイル（コラージュ風）</div>
+<div class="wrap">
+  <div class="d15">
+    <div class="d15-left">
+      <div class="d15-badge">✦ ABOUT MØSAÏQ</div>
+      <h2>挑戦者よ。<br>夢で終わるな。<br><span>事業にしろ。</span></h2>
+      <p>「やりたいことはあるけど、<br>何から始めれば…」<br>そんな人こそ、MØSAÏQへ。</p>
+    </div>
+    <div class="d15-right">
+      <a href="#" class="d15-tile a">MØSAÏQとは <div class="arr">→</div></a>
+      <a href="#" class="d15-tile b">参加する <div class="arr">→</div></a>
+      <a href="#" class="d15-tile c">イベント一覧 <div class="arr">→</div></a>
+    </div>
+  </div>
+</div>
+
+<div style="height:64px;"></div>
+</body>
+</html>

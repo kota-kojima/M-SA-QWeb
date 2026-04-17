@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <meta name="theme-color" content="#f4a302">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <meta name="format-detection" content="telephone=no">
+  <link rel="icon" href="../assets/images/common/favicon.svg" type="image/svg+xml">
+  <script defer src="../assets/js/vendor.js"></script>
+  <script defer src="../assets/js/common.js"></script>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/utilities.css">
+  <link rel="stylesheet" href="../assets/css/mosaiq.css">
+  <script>
+    window.addEventListener('load', function() {
+      setTimeout(function() {
+        var el = document.getElementById('loading');
+        if (el) { el.style.display = 'none'; }
+      }, 3000);
+    });
+  </script>
+  <title>NEWS | MØSAÏQ</title>
+  <meta name="description" content="MØSAÏQからのお知らせ・起業・副業に役立つ情報をお届けします。" />
+</head>
+
+<body id="pagetop" class="p_news">
+<div class="">
+
+<!-- Loading -->
+<div class="l_loading" id="loading">
+  <p class="l_loading_txt">LOADING<span class="dot">.</span><span class="dot">.</span><span class="dot">.</span></p>
+  <div class="l_loading_circle"></div>
+</div>
+
+<!-- Header -->
+<header class="l_header -scrolled" role="banner" id="header">
+  <div class="l_header_inner">
+    <div class="l_header_logo">
+      <a href="../index.html">
+        <img src="../assets/images/common/logo.svg" alt="MØSAÏQ" width="160" height="30">
+      </a>
+    </div>
+    <div class="l_header_nav" role="navigation">
+      <nav class="l_header_menu-pc" id="header-menu"><i class="current"></i>
+        <ul class="l_header_menu-pc_list">
+          <li><a href="../about/index.html" class="js-hoverUp-btn"><span class="js-hoverUp">ABOUT</span></a></li>
+          <li><a href="../events/index.html" class="js-hoverUp-btn"><span class="js-hoverUp">EVENTS</span></a></li>
+          <li class="-current"><a href="index.html" class="js-hoverUp-btn"><span class="js-hoverUp">NEWS</span></a></li>
+          <li><a href="../join/index.html" class="js-hoverUp-btn"><span class="js-hoverUp">JOIN</span></a></li>
+        </ul>
+        <a class="l_header_btn" href="../contact/index.html"><span>CONTACT</span></a>
+      </nav>
+    </div>
+    <button class="l_header_menu-btn" id="flopoverMenu_btn" aria-expanded="false" aria-label="メニューを開閉" data-target="flopoverMenu">
+      <span class="l_header_menu-btn_txt">MENU</span>
+      <i><span></span><span></span><span></span></i>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile Menu -->
+<div class="l_flopoverMenu" id="flopoverMenu" aria-label="メニュー" aria-hidden="true">
+  <div class="l_flopoverMenu_content -scrollable">
+    <div class="l_flopoverMenu_inner">
+      <nav class="l_flopoverMenu_nav">
+        <ul class="l_flopoverMenu_menu">
+          <li><a href="../index.html">HOME</a></li>
+          <li><a href="../about/index.html">ABOUT</a></li>
+          <li><a href="../events/index.html">EVENTS</a></li>
+          <li class="-current"><a href="index.html">NEWS</a></li>
+          <li><a href="../join/index.html">JOIN</a></li>
+        </ul>
+        <a class="l_flopoverMenu_btn" href="../contact/index.html"><span>CONTACT</span></a>
+      </nav>
+    </div>
+  </div>
+</div>
+
+<!-- Hero -->
+<div class="p_inner_hero" style="background-color:#3ecf8e!important;">
+  <div class="p_inner_hero_deco" style="width:260px;height:260px;top:-80px;right:5%;"></div>
+  <div class="p_inner_hero_deco" style="width:160px;height:160px;bottom:-40px;left:20%;"></div>
+  <p class="p_inner_hero_en">NEWS</p>
+  <h1 class="p_inner_hero_ttl">NEWS</h1>
+  <p class="p_inner_hero_sub">起業・副業に役立つ情報をお届け</p>
+</div>
+
+<main class="l_main" role="main">
+
+  <!-- Filter -->
+  <section class="p_inner_section" style="padding-bottom:0!important;">
+    <div class="c_section_inner">
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <button style="padding:8px 20px;border-radius:100px;border:2px solid var(--mq-orange);background:var(--mq-orange);color:#fff;font-weight:700;font-size:0.85rem;cursor:pointer;">すべて</button>
+        <button style="padding:8px 20px;border-radius:100px;border:2px solid var(--mq-orange);background:transparent;color:var(--mq-orange);font-weight:700;font-size:0.85rem;cursor:pointer;">イベント</button>
+        <button style="padding:8px 20px;border-radius:100px;border:2px solid var(--mq-orange);background:transparent;color:var(--mq-orange);font-weight:700;font-size:0.85rem;cursor:pointer;">ノウハウ</button>
+        <button style="padding:8px 20px;border-radius:100px;border:2px solid var(--mq-orange);background:transparent;color:var(--mq-orange);font-weight:700;font-size:0.85rem;cursor:pointer;">お知らせ</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- News List -->
+  <section class="p_inner_section">
+    <div class="c_section_inner">
+      <div class="p_news_list">
+
+        <a href="#" class="p_news_item">
+          <div class="p_news_item_thumb">
+            <img src="../assets/images/top/mv_tile8.svg" alt="">
+          </div>
+          <div class="p_news_item_body">
+            <div class="p_news_item_meta">
+              <span class="p_news_item_cat" style="background:#f4a302;color:#1a1410;">イベント</span>
+              <span class="p_news_item_date">2026.4.10</span>
+            </div>
+            <p class="p_news_item_ttl">【4月開催】キックオフイベント！MØSAÏQの全貌を語ります</p>
+          </div>
+        </a>
+
+        <a href="#" class="p_news_item">
+          <div class="p_news_item_thumb">
+            <img src="../assets/images/top/mv_tile6.svg" alt="">
+          </div>
+          <div class="p_news_item_body">
+            <div class="p_news_item_meta">
+              <span class="p_news_item_cat" style="background:#3ecf8e;color:#1a1410;">ノウハウ</span>
+              <span class="p_news_item_date">2026.4.5</span>
+            </div>
+            <p class="p_news_item_ttl">副業から起業へ。最初の一歩を踏み出すための3つのポイント</p>
+          </div>
+        </a>
+
+        <a href="#" class="p_news_item">
+          <div class="p_news_item_thumb">
+            <img src="../assets/images/top/mv_tile3.svg" alt="">
+          </div>
+          <div class="p_news_item_body">
+            <div class="p_news_item_meta">
+              <span class="p_news_item_cat" style="background:#ff5e7e;color:#fff;">お知らせ</span>
+              <span class="p_news_item_date">2026.4.1</span>
+            </div>
+            <p class="p_news_item_ttl">MØSAÏQコミュニティ、正式スタート！</p>
+          </div>
+        </a>
+
+        <a href="#" class="p_news_item">
+          <div class="p_news_item_thumb">
+            <img src="../assets/images/top/mv_tile5.svg" alt="">
+          </div>
+          <div class="p_news_item_body">
+            <div class="p_news_item_meta">
+              <span class="p_news_item_cat" style="background:#3ecf8e;color:#1a1410;">ノウハウ</span>
+              <span class="p_news_item_date">2026.3.28</span>
+            </div>
+            <p class="p_news_item_ttl">起業アイデアの見つけ方 — 「好き×得意×需要」の交差点を探そう</p>
+          </div>
+        </a>
+
+        <a href="#" class="p_news_item">
+          <div class="p_news_item_thumb">
+            <img src="../assets/images/top/mv_tile2.svg" alt="">
+          </div>
+          <div class="p_news_item_body">
+            <div class="p_news_item_meta">
+              <span class="p_news_item_cat" style="background:#f4a302;color:#1a1410;">イベント</span>
+              <span class="p_news_item_date">2026.3.20</span>
+            </div>
+            <p class="p_news_item_ttl">プレオープン体験会 — 先行メンバー50名が参加！レポートを公開します</p>
+          </div>
+        </a>
+
+        <a href="#" class="p_news_item">
+          <div class="p_news_item_thumb">
+            <img src="../assets/images/top/mv_tile7.svg" alt="">
+          </div>
+          <div class="p_news_item_body">
+            <div class="p_news_item_meta">
+              <span class="p_news_item_cat" style="background:#3ecf8e;color:#1a1410;">ノウハウ</span>
+              <span class="p_news_item_date">2026.3.15</span>
+            </div>
+            <p class="p_news_item_ttl">SNSで集客できる人と できない人の差はどこにある？</p>
+          </div>
+        </a>
+
+        <a href="#" class="p_news_item">
+          <div class="p_news_item_thumb">
+            <img src="../assets/images/top/mv_tile4.svg" alt="">
+          </div>
+          <div class="p_news_item_body">
+            <div class="p_news_item_meta">
+              <span class="p_news_item_cat" style="background:#ff5e7e;color:#fff;">お知らせ</span>
+              <span class="p_news_item_date">2026.3.1</span>
+            </div>
+            <p class="p_news_item_ttl">MØSAÏQベータ版、先行登録スタート！</p>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- Footer CTA -->
+<div class="l_footer_contact">
+  <div class="c_section_inner">
+    <a href="../join/index.html" class="l_footer_contact_block">
+      <div class="l_footer_contact_body">
+        <p class="l_footer_contact_ttl js-lettersfadeInUp">JOIN</p>
+        <h2 class="l_footer_contact_txt">気軽に参加してみよう。</h2>
+      </div>
+      <i class="l_footer_contact_icon c_icon -arrow-right"></i>
+    </a>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="l_footer" role="contentinfo">
+  <div class="l_footer_inner">
+    <div class="l_footer_logo">
+      <a href="../index.html" class="block">
+        <img src="../assets/images/common/logo.svg" alt="MØSAÏQ" width="140">
+      </a>
+    </div>
+    <nav class="l_footer_nav" role="navigation">
+      <ul class="l_footer_menu">
+        <li><a href="../index.html" class="js-hoverUp-btn"><span class="js-hoverUp">HOME</span></a></li>
+        <li><a href="../about/index.html" class="js-hoverUp-btn"><span class="js-hoverUp">ABOUT</span></a></li>
+        <li><a href="../events/index.html" class="js-hoverUp-btn"><span class="js-hoverUp">EVENTS</span></a></li>
+        <li><a href="index.html" class="js-hoverUp-btn"><span class="js-hoverUp">NEWS</span></a></li>
+        <li><a href="../join/index.html" class="js-hoverUp-btn"><span class="js-hoverUp">JOIN</span></a></li>
+      </ul>
+      <a class="l_footer_btn" href="../contact/index.html"><span>CONTACT</span></a>
+    </nav>
+    <div class="l_footer_bottom">
+      <nav class="l_footer_bottom_nav">
+        <ul class="l_footer_bottom_menu">
+          <li><a href="../privacy/index.html" class="c_link js-hoverUp-btn"><span class="js-hoverUp">PRIVACY POLICY</span></a></li>
+        </ul>
+        <p class="l_footer_copy">© MØSAÏQ</p>
+      </nav>
+      <div class="l_footer_pagetop font-en">
+        <a href="#pagetop" class="c_btn -xsmall -border">
+          <span class="c_btn_body"><span class="c_btn_txt js-hoverUp">PAGE TOP</span></span>
+          <i class="c_btn_icon c_icon -arrow-top"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</div>
+</body>
+</html>

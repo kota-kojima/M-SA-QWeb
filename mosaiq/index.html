@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <meta name="theme-color" content="#f4a302">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <meta name="format-detection" content="telephone=no">
+  <link rel="icon" href="assets/images/common/favicon.svg" type="image/svg+xml">
+  <script defer src="assets/js/vendor.js"></script>
+  <script defer src="assets/js/common.js"></script>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/utilities.css">
+  <link rel="stylesheet" href="assets/css/mosaiq.css">
+  <!-- ローディング強制解除フォールバック -->
+  <script>
+    window.addEventListener('load', function() {
+      setTimeout(function() {
+        var el = document.getElementById('loading');
+        if (el) { el.style.display = 'none'; }
+      }, 3000);
+    });
+  </script>
+  <title>MØSAÏQ | 起業コミュニティ</title>
+  <meta name="description" content="MØSAÏQは、起業・副業に挑戦したい若者が集まるコミュニティです。情報交換、イベント、1on1サポートで、あなたの挑戦を応援します。" />
+  <meta property="og:title" content="MØSAÏQ | 起業コミュニティ" />
+  <meta property="og:description" content="起業が、もっとたのしくなる。" />
+  <meta property="og:type" content="website" />
+</head>
+
+<body id="pagetop" class="p_top">
+<div class="">
+
+<!-- Loading -->
+<div class="l_loading" id="loading">
+  <p class="l_loading_txt">LOADING<span class="dot">.</span><span class="dot">.</span><span class="dot">.</span></p>
+  <div class="l_loading_circle"></div>
+</div>
+
+<!-- Header -->
+<header class="l_header" role="banner" id="header">
+  <div class="l_header_inner">
+    <div class="l_header_logo">
+      <a href="index.html">
+        <img src="assets/images/common/logo.svg" alt="MØSAÏQ" width="160" height="30">
+      </a>
+    </div>
+    <div class="l_header_nav" role="navigation">
+      <nav class="l_header_menu-pc" id="header-menu"><i class="current"></i>
+        <ul class="l_header_menu-pc_list">
+          <li><a href="about/index.html" class="js-hoverUp-btn"><span class="js-hoverUp">ABOUT</span></a></li>
+          <li><a href="events/index.html" class="js-hoverUp-btn"><span class="js-hoverUp">EVENTS</span></a></li>
+          <li><a href="news/index.html" class="js-hoverUp-btn"><span class="js-hoverUp">NEWS</span></a></li>
+          <li><a href="join/index.html" class="js-hoverUp-btn"><span class="js-hoverUp">JOIN</span></a></li>
+        </ul>
+        <a class="l_header_btn" href="contact/index.html"><span>CONTACT</span></a>
+      </nav>
+    </div>
+    <button class="l_header_menu-btn" id="flopoverMenu_btn" aria-expanded="false" aria-label="メニューを開閉" data-target="flopoverMenu">
+      <span class="l_header_menu-btn_txt">MENU</span>
+      <i><span></span><span></span><span></span></i>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile Menu -->
+<div class="l_flopoverMenu" id="flopoverMenu" aria-label="メニュー" aria-hidden="true">
+  <div class="l_flopoverMenu_content -scrollable">
+    <div class="l_flopoverMenu_inner">
+      <nav class="l_flopoverMenu_nav">
+        <ul class="l_flopoverMenu_menu">
+          <li class="-current"><a href="index.html">HOME</a></li>
+          <li><a href="about/index.html">ABOUT</a></li>
+          <li><a href="events/index.html">EVENTS</a></li>
+          <li><a href="news/index.html">NEWS</a></li>
+          <li><a href="join/index.html">JOIN</a></li>
+        </ul>
+        <a class="l_flopoverMenu_btn" href="contact/index.html"><span>CONTACT</span></a>
+      </nav>
+    </div>
+  </div>
+</div>
+
+<main class="l_main" role="main">
+
+  <!-- Background Circle -->
+  <div class="p_top_bg">
+    <div class="p_top_bg_circle"></div>
+  </div>
+
+  <div class="p_top_content" id="top-content">
+
+    <!-- ========== MV ========== -->
+    <section class="p_top_mv" id="mv">
+      <div class="p_top_mv_inner">
+        <h1 class="p_top_mv_ttl js-anim-mv-opening-first c_animate -bounce-in">
+          <div>
+            <span class="p_top_mv_logo-text">MØ<span>SA</span>ÏQ</span>
+            <p class="p_top_mv_catch">起業が、もっとたのしくなる。</p>
+          </div>
+        </h1>
+        <div class="p_top_mv_bg-wrapper" id="mv-bg-wrapper">
+          <div class="p_top_mv_imgs js-loop">
+            <div class="p_top_mv_img p_top_mv_img1"><div><img src="assets/images/top/mv_tile1.svg" class="w-full max-w-none" alt=""></div></div>
+            <div class="p_top_mv_img p_top_mv_img2"><div><img src="assets/images/top/mv_tile2.svg" class="w-full max-w-none" alt=""></div></div>
+            <div class="p_top_mv_img p_top_mv_img3"><div><img src="assets/images/top/mv_tile3.svg" class="w-full max-w-none" alt=""></div></div>
+            <div class="p_top_mv_img p_top_mv_img4"><div><img src="assets/images/top/mv_tile4.svg" class="w-full max-w-none" alt=""></div></div>
+            <div class="p_top_mv_img p_top_mv_img5"><div><img src="assets/images/top/mv_tile5.svg" class="w-full max-w-none" alt=""></div></div>
+            <div class="p_top_mv_img p_top_mv_img6"><div><img src="assets/images/top/mv_tile6.svg" class="w-full max-w-none" alt=""></div></div>
+            <div class="p_top_mv_img p_top_mv_img7"><div><img src="assets/images/top/mv_tile7.svg" class="w-full max-w-none" alt=""></div></div>
+            <div class="p_top_mv_img p_top_mv_img8"><div><img src="assets/images/top/mv_tile8.svg" class="w-full max-w-none" alt=""></div></div>
+          </div>
+        </div>
+      </div>
+      <!-- スクロール促進 -->
+      <div class="p_top_mv_scroll-hint">
+        <span class="p_top_mv_scroll-txt">SCROLL</span>
+        <span class="p_top_mv_scroll-line"></span>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="p_top_about" id="about-section">
+      <!-- Background overlay: fades in during phase 1 -->
+      <div class="p_top_about_section_bg" aria-hidden="true"></div>
+      <!-- Phase 1: hero catchphrase (centered, fades in) -->
+      <div class="p_top_about_hero" aria-hidden="true">
+        <p class="p_top_about_hero_txt">挑戦者よ。<br>夢で終わるな。<br><span class="mq-accent">事業にしろ。</span></p>
+      </div>
+      <!-- Phase 2: card layout (pops in after hero) -->
+      <div class="p_top_about_card">
+        <div class="c_section_inner -pd-small -pd-min-none">
+          <div class="p_top_about_box" id="about-container">
+            <p class="p_top_about_en p_top_en js-scrollInMove">ABOUT<br>MØSAÏQ</p>
+            <div class="p_top_about_body">
+              <div>
+                <h2 class="p_top_about_lead p_top_lead">挑戦者よ。<br>夢で終わるな。<br><span class="mq-accent">事業にしろ。</span></h2>
+                <p class="p_top_about_sub">「やりたいことはあるけど、<br>何から始めれば…」<br>そんな人こそ、MØSAÏQへ。</p>
+              </div>
+              <nav class="p_top_about_nav">
+                <ul class="p_top_about_nav_list">
+                  <li><a href="about/index.html" class="p_top_btn"><span class="p_top_btn_body"><span class="p_top_btn_txt js-hoverUp">MØSAÏQとは</span></span><i class="p_top_btn_icon c_icon -arrow-right"></i></a></li>
+                  <li><a href="join/index.html" class="p_top_btn"><span class="p_top_btn_body"><span class="p_top_btn_txt js-hoverUp">参加する</span></span><i class="p_top_btn_icon c_icon -arrow-right"></i></a></li>
+                  <li><a href="events/index.html" class="p_top_btn"><span class="p_top_btn_body"><span class="p_top_btn_txt js-hoverUp">イベント一覧</span></span><i class="p_top_btn_icon c_icon -arrow-right"></i></a></li>
+                </ul>
+              </nav>
+            </div>
+            <div class="p_top_about_bg">
+              <picture>
+                <img src="assets/images/top/mv_tile7.svg" alt="">
+              </picture>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTENTS（横スクロール） ========== -->
+    <div class="p_top_bg_red relative z-3">
+
+      <section class="p_top_service">
+        <div class="p_top_service_inner">
+          <div class="p_top_service_horizontal-wrapper" id="horizontal-wrapper">
+            <div class="p_top_heading-area -lv1 text-white">
+              <h2 class="p_top_service_ttl p_top_en js-lettersfadeInUp js-scrollInMove">CONTENTS</h2>
+              <span class="p_top_service_ttl_badge js-scrollInMove c_animate -bounce-in" data-delay="0.4"><span></span></span>
+            </div>
+            <div class="p_top_service_horizontal" id="horizontal-container">
+              <div class="p_top_service_lead p_top_lead js-scrollInMove c_animate -bounce-in" data-delay="0.1">
+                <p>MØSAÏQは、<br>起業への想いを<br>形にします。</p>
+              </div>
+              <div class="p_top_service_heart js-scrollInMove c_animate -bounce-in"><span></span></div>
+              <ul class="p_top_service_list">
+                <li class="js-anim-horizontal-move c_animate -bounceInUp" data-delay="0.2">
+                  <div class="p_top_service_list_img js-anim-fadeInUp">
+                    <a href="about/index.html#chat" class="p_top_service_list_link c_hover-img">
+                      <div class="p_top_service_list_body">
+                        <span class="p_top_service_list_num">01</span>
+                        <h3 class="p_top_service_list_ttl">雑談スペース</h3>
+                        <p class="p_top_service_list_txt">みんなで繋がったり、<br>情報を交換しよう</p>
+                        <div class="p_top_service_list_icon"><i class="c_icon -arrow-right"></i></div>
+                      </div>
+                      <picture class="c_hover-img_wrap">
+                        <img src="assets/images/top/mv_tile1.svg" alt="雑談スペース">
+                      </picture>
+                    </a>
+                  </div>
+                </li>
+                <li class="js-anim-horizontal-move c_animate -bounceInUp" data-delay="0.4">
+                  <div class="p_top_service_list_img js-anim-fadeInUp">
+                    <a href="about/index.html#knowledge" class="p_top_service_list_link c_hover-img">
+                      <div class="p_top_service_list_body">
+                        <span class="p_top_service_list_num">02</span>
+                        <h3 class="p_top_service_list_ttl">情報 / ノウハウ</h3>
+                        <p class="p_top_service_list_txt">起業に必要な情報や、<br>ノウハウが充実！</p>
+                        <div class="p_top_service_list_icon"><i class="c_icon -arrow-right"></i></div>
+                      </div>
+                      <picture class="c_hover-img_wrap">
+                        <img src="assets/images/top/mv_tile2.svg" alt="情報・ノウハウ">
+                      </picture>
+                    </a>
+                  </div>
+                </li>
+                <li class="js-anim-horizontal-move c_animate -bounceInUp">
+                  <div class="p_top_service_list_img js-anim-fadeInUp">
+                    <a href="about/index.html#support" class="p_top_service_list_link c_hover-img">
+                      <div class="p_top_service_list_body">
+                        <span class="p_top_service_list_num">03</span>
+                        <h3 class="p_top_service_list_ttl">オンラインサポート</h3>
+                        <p class="p_top_service_list_txt">オンライン講義や、<br>1on1相談会まで</p>
+                        <div class="p_top_service_list_icon"><i class="c_icon -arrow-right"></i></div>
+                      </div>
+                      <picture class="c_hover-img_wrap">
+                        <img src="assets/images/top/mv_tile3.svg" alt="オンラインサポート">
+                      </picture>
+                    </a>
+                  </div>
+                </li>
+                <li class="js-anim-horizontal-move c_animate -bounceInUp">
+                  <div class="p_top_service_list_img js-anim-fadeInUp">
+                    <a href="events/index.html" class="p_top_service_list_link c_hover-img">
+                      <div class="p_top_service_list_body">
+                        <span class="p_top_service_list_num">04</span>
+                        <h3 class="p_top_service_list_ttl">イベント情報</h3>
+                        <p class="p_top_service_list_txt">MØSAÏQが開催する、<br>イベント情報はこちら</p>
+                        <div class="p_top_service_list_icon"><i class="c_icon -arrow-right"></i></div>
+                      </div>
+                      <picture class="c_hover-img_wrap">
+                        <img src="assets/images/top/mv_tile4.svg" alt="イベント情報">
+                      </picture>
+                    </a>
+                  </div>
+                </li>
+                <li class="js-anim-horizontal-move c_animate -bounceInUp">
+                  <div class="p_top_service_list_img js-anim-fadeInUp">
+                    <a href="join/index.html" class="p_top_service_list_link c_hover-img">
+                      <div class="p_top_service_list_body">
+                        <span class="p_top_service_list_num">05</span>
+                        <h3 class="p_top_service_list_ttl">限定コンテンツ</h3>
+                        <p class="p_top_service_list_txt">メンバーだけが見れる、<br>限定コンテンツ</p>
+                        <div class="p_top_service_list_icon"><i class="c_icon -arrow-right"></i></div>
+                      </div>
+                      <picture class="c_hover-img_wrap">
+                        <img src="assets/images/top/mv_tile5.svg" alt="限定コンテンツ">
+                      </picture>
+                    </a>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== EVENTS ========== -->
+      <section class="p_top_events" id="events-section">
+        <h2 class="p_top_events_ttl">EVENTS</h2>
+        <div class="p_top_events_stage" id="p-events-stage">
+          <ul class="p_top_events_list" id="p-events-list">
+            <li class="p_top_events_item" data-meta="EVENT | 2026.4.10" data-title="キックオフイベント！MØSAÏQの全貌を語ります" style="--card-rot: -4deg">
+              <a href="events/index.html" class="p_top_events_card">
+                <img src="assets/images/top/mv_tile8.svg" alt="キックオフイベント">
+              </a>
+            </li>
+            <li class="p_top_events_item" data-meta="EVENT | 2026.3.22" data-title="副業スタートアップ勉強会" style="--card-rot: 3deg">
+              <a href="events/index.html" class="p_top_events_card">
+                <img src="assets/images/top/mv_tile6.svg" alt="副業スタートアップ勉強会">
+              </a>
+            </li>
+            <li class="p_top_events_item" data-meta="EVENT | 2026.3.8" data-title="1on1相談会 — 起業の悩みを聞かせて" style="--card-rot: -6deg">
+              <a href="events/index.html" class="p_top_events_card">
+                <img src="assets/images/top/mv_tile3.svg" alt="1on1相談会">
+              </a>
+            </li>
+            <li class="p_top_events_item" data-meta="EVENT | 2026.2.25" data-title="メンバー交流会 — はじめましての夜" style="--card-rot: 5deg">
+              <a href="events/index.html" class="p_top_events_card">
+                <img src="assets/images/top/mv_tile4.svg" alt="メンバー交流会">
+              </a>
+            </li>
+            <li class="p_top_events_item" data-meta="EVENT | 2026.2.10" data-title="ビジネスアイデア発表会 vol.1" style="--card-rot: -2deg">
+              <a href="events/index.html" class="p_top_events_card">
+                <img src="assets/images/top/mv_tile5.svg" alt="ビジネスアイデア発表会">
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="p_top_events_caption_area">
+          <span class="p_top_events_meta_txt" id="p-events-meta">EVENT | 2026.4.10</span>
+          <p class="p_top_events_card_ttl" id="p-events-title">キックオフイベント！MØSAÏQの全貌を語ります</p>
+        </div>
+        <div class="p_top_events_dots" id="p-events-dots"></div>
+        <div class="p_top_events_morebtn">
+          <a href="events/index.html" class="p_top_btn -small">
+            <span class="p_top_btn_body"><span class="p_top_btn_txt js-hoverUp">イベント一覧を見る</span></span>
+            <i class="p_top_btn_icon c_icon -arrow-right"></i>
+          </a>
+        </div>
+      </section>
+
+      <!-- ========== NEWS ========== -->
+      <section class="p_top_topics">
+        <div class="c_section_inner -pd-min-none">
+          <div class="p_top_box-rounded p_top_topics_box js-scrollInMove c_animate -bounceInUp">
+            <div class="p_top_topics_scroll"></div>
+
+            <div class="md:flex md:justify-between md:flex-start">
+              <div class="md:w-[40%]">
+                <h2 class="p_top_heading-lv2">起業・副業に役立つ<br>「情報」をお届け。</h2>
+                <div class="md:mt-12 max-md:hidden">
+                  <a href="news/index.html" class="p_top_btn -small">
+                    <span class="p_top_btn_body"><span class="p_top_btn_txt js-hoverUp">一覧を見る</span></span>
+                    <i class="p_top_btn_icon c_icon -arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+
+              <div class="md:w-[59%]">
+                <ul class="p_top_news_list max-md:mt-[36px]">
+                  <li>
+                    <a href="news/index.html" class="p_top_news_list_link">
+                      <div class="p_top_news_list_img">
+                        <img src="assets/images/top/mv_tile8.svg" class="w-full max-w-none" alt="">
+                      </div>
+                      <div class="p_top_news_list_body">
+                        <div class="flex items-center mb-1">
+                          <span class="p_top_news_list_category" style="background-color:#f4a302;color:#1a1410">イベント</span>
+                          <span class="p_top_news_list_date">2026.4.10</span>
+                        </div>
+                        <p class="p_top_news_list_txt">【4月開催】キックオフイベント！MØSAÏQの全貌を語ります</p>
+                      </div>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="news/index.html" class="p_top_news_list_link">
+                      <div class="p_top_news_list_img">
+                        <img src="assets/images/top/mv_tile6.svg" class="w-full max-w-none" alt="">
+                      </div>
+                      <div class="p_top_news_list_body">
+                        <div class="flex items-center mb-1">
+                          <span class="p_top_news_list_category" style="background-color:#3ecf8e;color:#1a1410">ノウハウ</span>
+                          <span class="p_top_news_list_date">2026.4.5</span>
+                        </div>
+                        <p class="p_top_news_list_txt">副業から起業へ。最初の一歩を踏み出すための3つのポイント</p>
+                      </div>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="news/index.html" class="p_top_news_list_link">
+                      <div class="p_top_news_list_img">
+                        <img src="assets/images/top/mv_tile3.svg" class="w-full max-w-none" alt="">
+                      </div>
+                      <div class="p_top_news_list_body">
+                        <div class="flex items-center mb-1">
+                          <span class="p_top_news_list_category" style="background-color:#ff5e7e;color:#fff">お知らせ</span>
+                          <span class="p_top_news_list_date">2026.4.1</span>
+                        </div>
+                        <p class="p_top_news_list_txt">MØSAÏQコミュニティ、正式スタート！</p>
+                      </div>
+                    </a>
+                  </li>
+                </ul>
+                <div class="mt-10 md:hidden">
+                  <a href="news/index.html" class="p_top_btn -small">
+                    <span class="p_top_btn_body"><span class="p_top_btn_txt js-hoverUp">一覧を見る</span></span>
+                    <i class="p_top_btn_icon c_icon -arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div><!-- /.p_top_bg_red -->
+
+  </div><!-- /.p_top_content -->
+
+</main>
+
+<!-- Footer CTA -->
+<div class="l_footer_contact">
+  <div class="c_section_inner">
+    <a href="join/index.html" class="l_footer_contact_block">
+      <div class="l_footer_contact_body">
+        <p class="l_footer_contact_ttl">のぞいてみる。</p>
+        <h2 class="l_footer_contact_txt">まずは気軽に参加してみよう。</h2>
+      </div>
+      <i class="l_footer_contact_icon c_icon -arrow-right"></i>
+    </a>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="l_footer" role="contentinfo">
+  <div class="l_footer_inner">
+    <div class="l_footer_logo">
+      <a href="index.html" class="block">
+        <img src="assets/images/common/logo.svg" alt="MØSAÏQ" width="140">
+      </a>
+    </div>
+    <nav class="l_footer_nav" role="navigation">
+      <ul class="l_footer_menu">
+        <li><a href="index.html" class="js-hoverUp-btn"><span class="js-hoverUp">HOME</span></a></li>
+        <li><a href="about/index.html" class="js-hoverUp-btn"><span class="js-hoverUp">ABOUT</span></a></li>
+        <li><a href="events/index.html" class="js-hoverUp-btn"><span class="js-hoverUp">EVENTS</span></a></li>
+        <li><a href="news/index.html" class="js-hoverUp-btn"><span class="js-hoverUp">NEWS</span></a></li>
+        <li><a href="join/index.html" class="js-hoverUp-btn"><span class="js-hoverUp">JOIN</span></a></li>
+      </ul>
+      <a class="l_footer_btn" href="contact/index.html"><span>CONTACT</span></a>
+    </nav>
+    <div class="l_footer_bottom">
+      <nav class="l_footer_bottom_nav">
+        <ul class="l_footer_bottom_menu">
+          <li><a href="privacy/index.html" class="c_link js-hoverUp-btn"><span class="js-hoverUp">PRIVACY POLICY</span></a></li>
+        </ul>
+        <p class="l_footer_copy">© MØSAÏQ</p>
+      </nav>
+      <div class="l_footer_pagetop font-en">
+        <a href="#pagetop" class="c_btn -xsmall -border">
+          <span class="c_btn_body"><span class="c_btn_txt js-hoverUp">PAGE TOP</span></span>
+          <i class="c_btn_icon c_icon -arrow-top"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="c_navi_scroll !fixed z-5">
+  <a href="" aria-label="進む" class="pointer-events-none"></a>
+</div>
+
+</div>
+
+<script>
+/* ── ABOUT entrance animation ─────────────────────── */
+(function () {
+  'use strict';
+  window.addEventListener('load', function () {
+    var about = document.querySelector('.p_top_about');
+    if (!about) return;
+
+    /* スクロールロック */
+    function lockScroll() {
+      var scrollY = window.scrollY;
+      document.body.style.position  = 'fixed';
+      document.body.style.top       = '-' + scrollY + 'px';
+      document.body.style.left      = '0';
+      document.body.style.right     = '0';
+      document.body.style.overflow  = 'hidden';
+      document.body.dataset.scrollY = scrollY;
+    }
+    function unlockScroll() {
+      var scrollY = parseInt(document.body.dataset.scrollY || '0', 10);
+      document.body.style.position = '';
+      document.body.style.top      = '';
+      document.body.style.left     = '';
+      document.body.style.right    = '';
+      document.body.style.overflow = '';
+      window.scrollTo(0, scrollY);
+    }
+
+    /* Step3: heroTxt → lead FLIP モーフ */
+    function startMorph() {
+      var heroTxt = about.querySelector('.p_top_about_hero_txt');
+      var lead    = about.querySelector('.p_top_about_lead');
+      var card    = about.querySelector('.p_top_about_card');
+
+      if (!heroTxt || !lead) {
+        about.classList.add('is-done');
+        unlockScroll();
+        return;
+      }
+
+      /* leadの最終位置を正確に測るため、カードを一時的に可視・位置確定状態にする */
+      if (card) {
+        card.style.opacity   = '1';
+        card.style.transform = 'none';
+      }
+      lead.style.visibility = 'hidden'; /* 見えないが座標確定 */
+      void about.offsetHeight;          /* reflow */
+
+      var heroRect = heroTxt.getBoundingClientRect();
+      var leadRect = lead.getBoundingClientRect();
+
+      /* 一時変更を元に戻す */
+      if (card) {
+        card.style.opacity   = '';
+        card.style.transform = '';
+      }
+      lead.style.visibility = '';
+
+      /* FLIP計算: heroTxt中心 → lead中心、スケールはwidth比 */
+      var heroCx = heroRect.left + heroRect.width  / 2;
+      var heroCy = heroRect.top  + heroRect.height / 2;
+      var leadCx = leadRect.left + leadRect.width  / 2;
+      var leadCy = leadRect.top  + leadRect.height / 2;
+      var scale  = leadRect.width / heroRect.width;
+      var tx     = leadCx - heroCx;
+      var ty     = leadCy - heroCy;
+
+      /* heroTxt: animationを停止してtransitionに切り替える */
+      heroTxt.style.animation  = 'none';
+      heroTxt.style.opacity    = '1';
+      heroTxt.style.transform  = 'translate(0,0) scale(1)';
+      void heroTxt.offsetHeight; /* reflow でcurrent stateを確定 */
+
+      /* leadを一時的に非表示（heroTxtが重なるため） */
+      lead.style.opacity = '0';
+
+      /* カードをフェードイン */
+      about.classList.add('is-card-in');
+
+      /* 次フレームでtransform + opacityにtransitionをかけて移動開始 */
+      requestAnimationFrame(function () {
+        requestAnimationFrame(function () {
+          heroTxt.style.transition = 'transform 0.6s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.35s ease 0.3s';
+          heroTxt.style.transform  = 'translate(' + tx + 'px, ' + ty + 'px) scale(' + scale + ')';
+          heroTxt.style.opacity    = '0';
+        });
+      });
+
+      /* モーフ完了後: leadを表示・hero非表示・is-done */
+      setTimeout(function () {
+        lead.style.opacity = '';
+        about.classList.remove('is-animating');
+        about.classList.remove('is-bg-in');
+        about.classList.remove('is-hero-in');
+        about.classList.remove('is-card-in');
+        about.classList.add('is-done');
+        unlockScroll();
+      }, 800);
+    }
+
+    var observer = new IntersectionObserver(function (entries) {
+      if (entries[0].isIntersecting &&
+          !about.classList.contains('is-animating') &&
+          !about.classList.contains('is-done')) {
+        observer.disconnect();
+        lockScroll();
+
+        /* Step1: is-animating (fixed overlay展開) + 背景フェードイン */
+        about.classList.add('is-animating');
+        about.classList.add('is-bg-in');
+
+        /* Step2: テキストポップイン (400ms後) */
+        setTimeout(function () {
+          about.classList.add('is-hero-in');
+
+          /* Step3: モーフ開始 (さらに1100ms後 = 計1500ms) */
+          setTimeout(startMorph, 1100);
+        }, 400);
+      }
+    }, { threshold: 0.4 });
+
+    observer.observe(about);
+  });
+})();
+
+/* ── EVENTS slider ────────────────────────────────── */
+(function() {
+  'use strict';
+  window.addEventListener('load', function() {
+    var items  = [].slice.call(document.querySelectorAll('.p_top_events_item'));
+    if (!items.length) return;
+
+    var total   = items.length;
+    var current = 0;
+    var timer;
+    var STATES  = ['is-active','is-prev1','is-prev2','is-next1','is-next2','is-hidden'];
+
+    function getState(i) {
+      var d = ((i - current) % total + total) % total;
+      if (d === 0)           return 'is-active';
+      if (d === 1)           return 'is-next1';
+      if (d === 2)           return 'is-next2';
+      if (d === total - 1)   return 'is-prev1';
+      if (d === total - 2)   return 'is-prev2';
+      return 'is-hidden';
+    }
+
+    function update() {
+      items.forEach(function(el, i) {
+        STATES.forEach(function(s) { el.classList.remove(s); });
+        el.classList.add(getState(i));
+      });
+      /* caption */
+      var active = document.querySelector('.p_top_events_item.is-active');
+      if (active) {
+        var metaEl  = document.getElementById('p-events-meta');
+        var titleEl = document.getElementById('p-events-title');
+        if (metaEl)  metaEl.textContent  = active.dataset.meta  || '';
+        if (titleEl) titleEl.textContent = active.dataset.title || '';
+      }
+      /* dots */
+      [].forEach.call(document.querySelectorAll('.p_top_events_dot'), function(d, i) {
+        d.classList.toggle('-active', i === current);
+      });
+    }
+
+    /* build dots */
+    var dotsEl = document.getElementById('p-events-dots');
+    if (dotsEl) {
+      items.forEach(function(_, i) {
+        var btn = document.createElement('button');
+        btn.className = 'p_top_events_dot';
+        btn.setAttribute('aria-label', (i + 1) + '枚目');
+        btn.addEventListener('click', function() {
+          current = i; update();
+          clearInterval(timer); startTimer();
+        });
+        dotsEl.appendChild(btn);
+      });
+    }
+
+    function startTimer() {
+      timer = setInterval(function() {
+        current = (current + 1) % total;
+        update();
+      }, 2000);
+    }
+
+    /* pause on hover */
+    var stage = document.getElementById('p-events-stage');
+    if (stage) {
+      stage.addEventListener('mouseenter', function() { clearInterval(timer); });
+      stage.addEventListener('mouseleave', function() { startTimer(); });
+    }
+
+    update();
+    startTimer();
+  });
+})();
+</script>
+
+<script>
+(function() {
+  window.addEventListener('load', function() {
+    var ttl    = document.querySelector('.p_top_mv_ttl');
+    var orange = document.querySelector('.p_top_bg_red');
+    var header = document.getElementById('header');
+    if (!ttl || !orange) return;
+    ttl.style.transition = 'opacity 0.4s ease';
+
+    var wasOnOrange = false;
+    var isHovered   = false;
+
+    /* ホバーで完全復活 → マウスが外れたら再びロゴのみ */
+    if (header) {
+      header.addEventListener('mouseenter', function() {
+        if (!wasOnOrange) return;
+        isHovered = true;
+        header.classList.remove('-on-orange');
+        animateNavItems(false);
+      });
+      header.addEventListener('mouseleave', function() {
+        if (!wasOnOrange) return;
+        isHovered = false;
+        header.classList.add('-on-orange');
+        animateNavItems(true);
+      });
+    }
+
+    /* ナビアイテムがロゴへ飛び込む / 戻るアニメーション */
+    function animateNavItems(entering) {
+      if (!header) return;
+      var logoEl = header.querySelector('.l_header_logo');
+      var navEls = [].slice.call(header.querySelectorAll(
+        '.l_header_menu-pc_list li, .l_header_menu-pc .l_header_btn'
+      ));
+      if (!logoEl || !navEls.length) return;
+
+      var lr = logoEl.getBoundingClientRect();
+      var lx = lr.left + lr.width  * 0.5;
+      var ly = lr.top  + lr.height * 0.5;
+
+      navEls.forEach(function(el, i) {
+        var er = el.getBoundingClientRect();
+        var ex = er.left + er.width  * 0.5;
+        var ey = er.top  + er.height * 0.5;
+        var dx = lx - ex;
+        var dy = ly - ey;
+
+        if (entering) {
+          /* 右→左の順に飛び込む（CONTACTが最初） */
+          var d = (navEls.length - 1 - i) * 55;
+          el.style.transition = 'opacity 0.2s ease ' + d + 'ms, transform 0.38s cubic-bezier(.4,0,.8,.6) ' + d + 'ms';
+          el.style.transform  = 'translate(' + dx + 'px,' + dy + 'px) scale(0)';
+          el.style.opacity    = '0';
+          el.style.pointerEvents = 'none';
+        } else {
+          /* 左→右の順に戻る */
+          var d2 = i * 50;
+          el.style.transition = 'opacity 0.25s ease ' + d2 + 'ms, transform 0.32s cubic-bezier(.2,.8,.2,1) ' + d2 + 'ms';
+          el.style.transform  = '';
+          el.style.opacity    = '';
+          el.style.pointerEvents = '';
+        }
+      });
+    }
+
+    var rafPending = false;
+    function onScroll() {
+      if (rafPending) return;
+      rafPending = true;
+      requestAnimationFrame(function() {
+        rafPending = false;
+        var orangeTop = orange.getBoundingClientRect().top;
+
+        /* MV タイトルのフェードアウト */
+        if (orangeTop < window.innerHeight * 0.6) {
+          ttl.style.opacity = '0';
+          ttl.style.pointerEvents = 'none';
+        } else {
+          ttl.style.opacity = '';
+          ttl.style.pointerEvents = '';
+        }
+
+        /* ヘッダー：orangeに入ったらロゴのみ（NEWS以降も維持）
+           上にスクロールして戻ったときだけ復活 / ホバー中は触らない */
+        if (header && !isHovered) {
+          var onOrange = orangeTop < 0;
+          if (onOrange !== wasOnOrange) {
+            wasOnOrange = onOrange;
+            if (onOrange) {
+              header.classList.add('-on-orange');
+              animateNavItems(true);
+            } else {
+              header.classList.remove('-on-orange');
+              animateNavItems(false);
+            }
+          }
+        }
+      });
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  });
+})();
+</script>
+</body>
+</html>

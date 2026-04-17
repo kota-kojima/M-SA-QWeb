@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>ABOUT セクション デザイン比較</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/utilities.css">
+  <link rel="stylesheet" href="assets/css/mosaiq.css">
+  <style>
+    body { background: #f5f0ea; font-family: 'Noto Sans JP', sans-serif; }
+    .preview-label {
+      text-align: center;
+      padding: 32px 0 16px;
+      font-size: 1rem;
+      font-weight: 900;
+      color: #888;
+      letter-spacing: 0.1em;
+    }
+    .preview-wrap {
+      max-width: 1200px;
+      margin: 0 auto 64px;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 8px 40px rgba(0,0,0,0.12);
+    }
+
+    /* ===== ① フルスクリーン分割 ===== */
+    .d1 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 480px;
+    }
+    .d1-left {
+      background: #1a1410;
+      padding: 64px 56px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .d1-left h2 {
+      font-size: clamp(2rem, 3.5vw, 3rem);
+      font-weight: 900;
+      color: #fff;
+      line-height: 1.5;
+    }
+    .d1-left h2 span { color: #f4a302; }
+    .d1-left p {
+      color: rgba(255,255,255,0.5);
+      margin-top: 24px;
+      font-size: 0.85rem;
+      letter-spacing: 0.1em;
+    }
+    .d1-right {
+      background: #f4a302;
+      padding: 64px 48px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 20px;
+    }
+    .d1-btn {
+      background: #fff;
+      color: #f4a302;
+      border: none;
+      border-radius: 100px;
+      padding: 18px 32px;
+      font-size: 1rem;
+      font-weight: 900;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .d1-btn span { font-size: 1.2rem; }
+
+    /* ===== ② カード型グリッド ===== */
+    .d2 {
+      background: #fff9f2;
+      padding: 64px 56px;
+    }
+    .d2-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr 1fr 1fr;
+      gap: 20px;
+      align-items: stretch;
+    }
+    .d2-catch {
+      background: linear-gradient(135deg, #f4a302, #ff5e7e);
+      border-radius: 24px;
+      padding: 40px 32px;
+      display: flex;
+      align-items: flex-end;
+    }
+    .d2-catch h2 {
+      font-size: 1.6rem;
+      font-weight: 900;
+      color: #fff;
+      line-height: 1.5;
+    }
+    .d2-card {
+      background: #fff;
+      border-radius: 24px;
+      padding: 32px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 4px 20px rgba(244,163,2,0.15);
+      border: 2px solid rgba(244,163,2,0.2);
+      text-decoration: none;
+      transition: transform 0.2s;
+    }
+    .d2-card:hover { transform: translateY(-4px); }
+    .d2-card p { font-size: 1rem; font-weight: 900; color: #f4a302; }
+    .d2-card .arr {
+      width: 40px; height: 40px;
+      background: #f4a302;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      color: #fff; font-size: 1.1rem;
+      margin-top: 24px;
+      align-self: flex-end;
+    }
+
+    /* ===== ③ タイポグラフィ主役 ===== */
+    .d3 {
+      background: #1a1410;
+      padding: 72px 56px;
+      position: relative;
+      overflow: hidden;
+      min-height: 480px;
+      display: flex;
+      align-items: center;
+      gap: 64px;
+    }
+    .d3-bg {
+      position: absolute;
+      inset: 0;
+      font-family: 'Nunito', sans-serif;
+      font-weight: 900;
+      font-size: 18vw;
+      color: rgba(244,163,2,0.08);
+      line-height: 0.85;
+      letter-spacing: -0.02em;
+      pointer-events: none;
+      user-select: none;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding-left: 40px;
+    }
+    .d3-left { position: relative; z-index: 1; flex: 1; }
+    .d3-left h2 {
+      font-size: clamp(2rem, 3vw, 2.8rem);
+      font-weight: 900;
+      color: #fff;
+      line-height: 1.5;
+    }
+    .d3-left h2 em { color: #f4a302; font-style: normal; }
+    .d3-right { position: relative; z-index: 1; display: flex; flex-direction: column; gap: 16px; min-width: 320px; }
+    .d3-btn {
+      border: 1.5px solid rgba(244,163,2,0.5);
+      border-radius: 100px;
+      padding: 16px 32px;
+      color: #fff;
+      background: rgba(244,163,2,0.1);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 900;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+    .d3-btn:hover { background: rgba(244,163,2,0.25); }
+
+    /* ===== ④ 斜め分割 ===== */
+    .d4 {
+      min-height: 480px;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+    }
+    .d4-bg-left {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(160deg, #f4a302 0%, #f4a302 55%, #fff9f2 55%, #fff9f2 100%);
+    }
+    .d4-inner {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      padding: 64px 56px;
+      align-items: center;
+    }
+    .d4-left h2 {
+      font-size: clamp(2rem, 3.5vw, 3rem);
+      font-weight: 900;
+      color: #fff;
+      line-height: 1.5;
+      text-shadow: 0 2px 12px rgba(0,0,0,0.1);
+    }
+    .d4-right { display: flex; flex-direction: column; gap: 16px; }
+    .d4-btn {
+      background: #fff;
+      border: 2px solid #f4a302;
+      border-radius: 100px;
+      padding: 16px 32px;
+      color: #f4a302;
+      font-weight: 900;
+      font-size: 0.95rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      text-decoration: none;
+      box-shadow: 0 4px 16px rgba(244,163,2,0.2);
+    }
+
+    /* ===== ⑤ シンプル中央寄せ ===== */
+    .d5 {
+      background: #fff;
+      padding: 80px 56px;
+      text-align: center;
+    }
+    .d5 h2 {
+      font-size: clamp(2.2rem, 4vw, 3.5rem);
+      font-weight: 900;
+      color: #1a1410;
+      line-height: 1.5;
+    }
+    .d5 h2 span { color: #f4a302; }
+    .d5-sub {
+      color: #6b5a4e;
+      margin-top: 16px;
+      font-size: 0.9rem;
+      line-height: 1.8;
+    }
+    .d5-btns {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      margin-top: 48px;
+      flex-wrap: wrap;
+    }
+    .d5-btn {
+      background: #fff;
+      border: 2px solid #f4a302;
+      border-radius: 100px;
+      padding: 16px 36px;
+      color: #f4a302;
+      font-weight: 900;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .d5-btn:hover, .d5-btn.-fill {
+      background: #f4a302;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+<div class="preview-label">① フルスクリーン分割レイアウト</div>
+<div class="preview-wrap">
+  <div class="d1">
+    <div class="d1-left">
+      <p style="color:#f4a302;font-size:0.8rem;letter-spacing:0.15em;font-weight:700;margin-bottom:16px;">ABOUT MØSAÏQ</p>
+      <h2>挑戦者よ。<br>夢で終わるな。<br><span>事業にしろ。</span></h2>
+      <p>ENTREPRENEUR COMMUNITY</p>
+    </div>
+    <div class="d1-right">
+      <a href="#" class="d1-btn">MØSAÏQとは <span>→</span></a>
+      <a href="#" class="d1-btn">参加する <span>→</span></a>
+      <a href="#" class="d1-btn">イベント一覧 <span>→</span></a>
+    </div>
+  </div>
+</div>
+
+<div class="preview-label">② カード型グリッド</div>
+<div class="preview-wrap">
+  <div class="d2">
+    <div class="d2-grid">
+      <div class="d2-catch">
+        <h2>挑戦者よ。<br>夢で終わるな。<br>事業にしろ。</h2>
+      </div>
+      <a href="#" class="d2-card">
+        <p>MØSAÏQとは</p>
+        <div class="arr">→</div>
+      </a>
+      <a href="#" class="d2-card">
+        <p>参加する</p>
+        <div class="arr">→</div>
+      </a>
+      <a href="#" class="d2-card">
+        <p>イベント一覧</p>
+        <div class="arr">→</div>
+      </a>
+    </div>
+  </div>
+</div>
+
+<div class="preview-label">③ タイポグラフィ主役</div>
+<div class="preview-wrap">
+  <div class="d3">
+    <div class="d3-bg"><div>ABOUT<br>MØSAÏQ</div></div>
+    <div class="d3-left">
+      <h2>挑戦者よ。<br>夢で終わるな。<br><em>事業にしろ。</em></h2>
+    </div>
+    <div class="d3-right">
+      <a href="#" class="d3-btn">MØSAÏQとは <span>→</span></a>
+      <a href="#" class="d3-btn">参加する <span>→</span></a>
+      <a href="#" class="d3-btn">イベント一覧 <span>→</span></a>
+    </div>
+  </div>
+</div>
+
+<div class="preview-label">④ 斜め分割＋グラデーション</div>
+<div class="preview-wrap">
+  <div class="d4">
+    <div class="d4-bg-left"></div>
+    <div class="d4-inner">
+      <div class="d4-left">
+        <p style="color:rgba(255,255,255,0.7);font-size:0.8rem;letter-spacing:0.15em;font-weight:700;margin-bottom:16px;">ABOUT MØSAÏQ</p>
+        <h2>挑戦者よ。<br>夢で終わるな。<br>事業にしろ。</h2>
+      </div>
+      <div class="d4-right">
+        <a href="#" class="d4-btn">MØSAÏQとは <span>→</span></a>
+        <a href="#" class="d4-btn">参加する <span>→</span></a>
+        <a href="#" class="d4-btn">イベント一覧 <span>→</span></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="preview-label">⑤ シンプル中央寄せ</div>
+<div class="preview-wrap">
+  <div class="d5">
+    <p style="font-size:0.8rem;letter-spacing:0.15em;font-weight:700;color:#f4a302;margin-bottom:12px;">ABOUT MØSAÏQ</p>
+    <h2>挑戦者よ。夢で終わるな。<br><span>事業にしろ。</span></h2>
+    <p class="d5-sub">「やりたいことはあるけど、何から始めれば…」<br>そんな人こそ、MØSAÏQへ。</p>
+    <div class="d5-btns">
+      <a href="#" class="d5-btn -fill">MØSAÏQとは</a>
+      <a href="#" class="d5-btn">参加する</a>
+      <a href="#" class="d5-btn">イベント一覧</a>
+    </div>
+  </div>
+</div>
+
+<div style="height:64px;"></div>
+</body>
+</html>
